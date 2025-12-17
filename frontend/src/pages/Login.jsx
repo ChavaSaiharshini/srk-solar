@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import axios from 'axios';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE =' https://srk-solar-api.onrender.com'
+;
 
 export default function Login() {
   const [username, setUsername] = useState('admin');
